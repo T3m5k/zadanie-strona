@@ -17,6 +17,8 @@ h2{
     font-family: Soliver, serif;
     color: rgb(255, 0, 0);
     font-size:100px;
+    background-color: blue;
+    border-radius: 10px;
 }
 hr{
     width: 100%;
